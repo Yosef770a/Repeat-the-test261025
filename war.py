@@ -7,6 +7,14 @@ def create_card(rank:str,suite:str) -> dict:
     return card
 
 
-
+def compare_cards(p1_card:dict, p2_card:dict) -> str:
+    p1_card_value = p1_card.get("value")
+    p2_card_value = p2_card.get("value")
+    if p1_card_value > p2_card_value:
+        return "p1"
+    elif p2_card_value > p1_card_value:
+        return "p2"
+    return "WAR"
+    
 
 
